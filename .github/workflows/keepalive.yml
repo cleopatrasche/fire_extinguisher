@@ -3,7 +3,7 @@ name: Supabase Keepalive
 
 on:
   schedule:
-    - cron: "37 0 * * 1,4"   # 매주 월·목 00:37 UTC (≈ KST 09:37). 7일보다 짧으면 충분
+    - cron: "37 */6 * * *"
   workflow_dispatch:          # 깃허브에서 수동 실행 버튼
 
 jobs:
